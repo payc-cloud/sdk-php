@@ -63,3 +63,7 @@ Para ejecutar las pruebas desde la raíz del repositorio:
 composer install
 composer test
 ```
+
+## Licencia
+
+[MIT](LICENSE) © 2026 PayC.
