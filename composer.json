@@ -1,0 +1,23 @@
+{
+    "name": "payc/sdk",
+    "description": "Cliente PHP para la API de pagos PayC 3.2",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "PayC\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "authors": [
+        {
+            "name": "PayC",
+            "email": "eprieto@payc.cl"
+        }
+    ]
+}
